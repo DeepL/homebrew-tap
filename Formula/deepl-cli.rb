@@ -1,8 +1,8 @@
 class DeeplCli < Formula
   desc "Translate, improve and localize text with the DeepL API"
   homepage "https://github.com/DeepL/deepl-cli"
-  url "https://registry.npmjs.org/@deepl/cli/-/cli-2.1.1.tgz"
-  sha256 "02843582aa4df047a675cb8b4deffc479311b89a0f50490ed312ee3210223036"
+  url "https://registry.npmjs.org/@deepl/cli/-/cli-2.1.2.tgz"
+  sha256 "131337462657c9c037f68c0815a641815712a66c10d75f232a55f6693cda4ff7"
   license "MIT"
 
   livecheck do
